@@ -1,0 +1,13 @@
+{
+    "name": "mission16-advanced",
+    "version": "1.0.0",
+    "description": "MNIST ONNX inference in JavaScript",
+    "main": "inference.js",
+    "scripts": {
+        "start": "node inference.js"
+    },
+    "dependencies": {
+        "onnxruntime-node": "^1.16.0",
+        "jimp": "^0.22.10"
+    }
+}
